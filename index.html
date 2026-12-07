@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAABFFBMVEX+/v7EGyD///8AAACIiIjAAACFDhLDFBrJFR357OzLSEjcGSHSHiHXGCDQFh3ZHyTlqquAAAC7Exz35uf9+Pjjo6StEhjJQUHqGyPmr7DkGiLDAAyoAACECA3VAACzAAB3AAClEBfw0tLz29urAAnpubqfAACYAADdkpPtyMnahIXRYmPMp6i0f4CMMzMTExOkpKSVlZV5eXnrAADmBBPGKy3Sa2zIMzfWd3nWn5/IamrNU1Xav8Diz8/FmpppaWlZWVnjcnPnXmDdS0veQkLgZWXeLjHngIHsjo/VCRH0bG/3jI/zXGDtQEG9Rka5MDG8VVWpOzy2Y2XCfH6nJyyZTE2oaWmJIiI2NjYoKCji3t5ERES98/jdAAANX0lEQVR4nO1bC1ubShOGaRGJNyJgmlIxgijkYm1rLm2i9VIv6Xe+tsdz1J7T//8/vpkFIpBNAkat3/PkbZ/WILv77juzM7MLEYQZZphhhhlmSAAQv5tDGqCrqv7cWIFqWcYzIwW6tbBgPTOpwCVS3jMjddxfWOifCM+EFTDopwuIL0rw6bcTEnTdcY3jlZWVpYWVY8N1dP03hgfSx3Yvz84tRH+BoU8/n595rq3/Bl40pH9xsthHOispILX+4smF/cR6ASj+BcmzNGCyRELFPyKzqq8/FS2cv+Kd9q1IFmYya+X8y+l58GM/JLtkLZwYT6MWCDaKxGy21LfOT88uy0646AiKrV6ena5Y/YCyZXnOo9MCcC4WrJDRwnHZTgWB4IPmq2eoGNPLOvce14gA2mUwVr//5cIfVRoEkaJ8dt5fXlxcXO5b5UfMPyCUz62VxcWVvnVW1sZ7CxGzjS/WEtGyTuxHEgtlOmNT7/fP7CwWoUDmnmJ4wCbL3qOIBaAuWdS/dexzRAJugsELasFafiyxQL9gnfe/uJw5k7N9PfkPZ1xUy1tkYi16D80K7FOSaXnREzhdg/b1w4f9/Q8f/nB4hJWWxMRqPawJwT6n2VpNnhYCKH98eMXw4b/IavgO3Q08q/CQrLDWZVOt8syDf49DTq9e7f9BJIddS6kxf8RJPRgnl+TvSy5nNP/i64Xx6tXrCPuXx8cX/vCN+iXNq3+uPQwrAINxOh3OF+CcWPuI1zHQZ+tsaGwAVzbn503RfxBWpNP8vHU6PEdQzvdfL3Dwev/LkGehqBJjxVkL9+E0j5xqCsd/z/Z5lAjWBWcZ2k1iVZqeFdh91EnirRvw+6M4LSycc1wabNMc0Vc+Tk6b+jkb1gl/d2ktjYSl8lr4zXlZllrTRVHQu2g8s8mdG3T7Y0hVuU1s8gVpuv0heJIsL4+ILlDrL48En5SAK1lGraZZgrhgaGIjugDMhqNJ8cwnhNOcl+8frkAvmDitUWLjVn00qeURsRuEErKSOvfeS0MH25sj0yg6HC4CPiS+9aiV0qaZjhByMidHorUyWmm8AfvnYF4SeTMJLmHgE0WZe0MGTnqNplSOGvNGcbqSNETJlKQON4SEPNAAoihxknsWUj62NWuDGfECMejlDs46AbnkufwZhAsGtKYsyvJ9AjsANhXlgb+Cz7MjVsAFczUBib8BBaUz6Epl070PKTK9NOgI51flrpghUhtcHwZoDSIL6CWcr5RfKvIobHjnGyB0XH5cz0bKj6U89IzVVTN/WGAelQhRoHKzDZIyN2IwuaRAb8b6ohmvys3cUkFLEpPNkCZ3uG8b3zqqazsEv+x1t3iHxFCW4jqDi/LmToGgb2CrTrwVLpoSZ6WDEu35IvCqHL0rxtcJfpZXZSlnVMDEid6RSBUYirlZMDpu0TRFH3XkiWG2nZgQGDjpjXx5mc3ELEBKqaR0ISXFcTslKUS7ZmDoGL5LTZPSydU/5SPlNFnASVzzZbmd7AVVcbyuSGzmCwUKohjOzVJ1aF+PtUGqNofOxqpcylUsMOulVgeopiwmr+h+Dfk0u55ru9V2FNmRWDv1nAZapjk0RZSKG2RGkmrhPGpCUvBakhSA3UFK3bIDttfGHBhPNVI3sUmkeqOkJ52hJK9ujKwleJyEjaEVS4FLLsVjjWdKYs1BU9dMM5X/MItIrZhtUPl0CoYOhaoc6w+cjaG1p2HijVVJrEBo4f5UqUpmmhGD1LzbKGNtjhcSxoIyjcGrJkaR+kgNEvo75DJSLD03cVAMAX5J4lIiG8pG5AAYTqgwiE8TFBojh1PBJ3PV7MZ7sMllBnUMYICmmgkEQxoyXFysauRH4Jm0AmLCAMirazmcikWp+P3gsKLJjIIdcTIoIFT5louxispNm3UQL63h08ba1o/MTgXadzmhLLRNNsIdJ1zMmE+qI013xyocFdi98cUDKpL6ltmpwF5L5ABQqEMzyny4+2anQhQRJyLybuZVYjzdgY+kvmeuFMBfXVuL3Y7KUP9OVM222UisCpwIWY6KYOYCdyU/TR2ROf2BS3O4CzMUZe6Uh5pER6qs0s4Asx0ZUJXEZFD5vrW2lZ3UR3LBWNGJdpKjwhEFqhEnoTbByQcGDPMLa2HG6+tvW2sb5VykYguFlDIHvlFqkoasMs0Eua1Fvoi6xZRSfmytvfmYmZSHpD4lSmp54OUecwvc0WcyHpOqGkW3mhlbfqB/ykfqDZISYkJLci3wDKyDSsC8PKPxGCt94FWxVDMlKQGkyBdQKJ8J1cpDSo3sJ0n6w5HywpoTwwFLNahddk5iVARhURzLXfciFc8IjtkKunXRowjlXKTaTkTKvz+pjylSSJNFBBC6kk1wupndnBAuXSjX4jPNufqI1I8EKb1Ak8V8QxVIboShKrZzF8I4lYNUmVJloqgHjWohUNulYRQmosQCAW4ykl3+vbb2pp6ZVG8rkfvYNfYPbu6GoWQAI6Ulq3RnE5E9zbBUeZC6HaZF6ukW9N5sbn7P/FgLHBR2u5fauullwzDUAOVxUBOImhh+epTe9uban5l3fqB/W9vcTrkgRoPp0E7Vc+BtbyaX0wRWV9ub26k9NdiGGolgjIQ6Bqnx4QcOcpVj4/DX9ubm9kP7VIoT7GwOmWMsKTT35s4Ec+eiwGnuIKmd9Goa10ChBtz6Kzaqrii2X1YNz6tWqx0E/ud5aGTX1hRdn8APVBojx2k6wN8o7ZWQFpygaLZd9qrd5vydD5sDxBxbbNeqhuvb0bFVegj0251cZ0HwF07jbrmGE1Z8tdrpltjIpjwp+7FTfgnLw24LyWmpAzXQ/kShcrhU6FTbLAWwnjTH9Qoi02QiGQ45YmeWWqqvKREzqOMImzlcipzqz52dnSvWg+Z67KRu+GQlJzmkJnarhh8Qu8IBckQpxurj1UdF0BW3U6LDuSn53BFD1UyxUEVr6goOkY8TeZDrYaE/9gDjvtTorM1ztQyBIw7dMWpNc8TB0wMRM5sFz9az6+TTaeEjSJTihYrJ2Tej/qMTimBmr6eg9kSs5G6OKkHNs1mZAlLml/1pUTxYEJhASsi0AImR4wuTz+hiSO1dcnDqgO9MDAz0pMVrS6ZmZ8hsZpB2xGYzvsdpN0V5PkiPE1PSvK80pbZHr9WOEckx6PE5mlofsdtkuzhCs1DrYJniur5vO87djkZzbNv3XRcLmk6t1Axz94jOurorUSjtGg5fLqAnLXLgS7LIOc8kacxmu1DzVFYv6ZPKPIzBOmZyAwuLpmhy6grJg1IwninXOK+Jo91QpEEEl2w9Toqp06TyKP5C9cTa8q4c1Pyy1ynMp7K6pN+dk5goV8qKoHiJIG5WoWCGfMhtMIU6yv2/uxBMActDr4WaRU9yzC4YAxmohmhXU7tV3zWqNXSB8JaSwl7+wKkVqoY98olnbmasEqJx6KTY1aMgTXbwVKxSYaiFrrmdsCyQfAWlEzsulWUHOR7rTCLWs5k1q8irrTlMKJx6J6pM+XMRyujtTNoyLQnloH5drBQf6u1MoVepFK/rOEtc6Cp7CiFLtfIkv6DvnXRMdk4J2uHNbrFYnJsr7j4IK4D6+vrcOnZ53ajTiqGHSN1M384AoPNMzEo2UVqfIxQrB9O/Ig1CvRJ0h7x2bw6Cd5ayvcsIZbK0XDA0UHo3aDvqaH29Pr2jHxYDQpVio4dCuezU28ySk6PHG1gallxFEHrXu5Ui9XUz3euZoNzQ9Irr16gRKHZHlMJxMjwzgrtcLEtyx1VAq+/SFIvXU5gQlzDrpPJXT8fUUY09CA/PeMe21gYvabGUK5aqDugBq7nD+37ZBPTDOSb3Ib3JUGgGmTwaZ+LBGXuuysK+VGp5ZZ8COfbZqJA7VO4nFsp0TS5eLPZYRlQcX/VapSjpmNVJ7RVMkSiR2C07sVdXyEkDsW5yi4VBpjHHGt/2INpz0/GI47ZEEkxuTjrfKUsy5iA3HV8jn1hHG46pfniUFLTcOlspybddGGwPy4BJRTG0pYLL/Z4OaNdBcCheH2YrYtnAwmHQrFhs8N5zolOTmiSO7Q3slj1qQIzHTCyMpMXDA96XQoYa6AeNYiUQeKQ3UmnZGbvRAmVMMMK802BD4Bi3N72xhQP7Xf3mNhS3cjgup2NVM16qCb91boohrWLx5iBI7Rw+oP/bu66ESap425jghlMmC6w9riqDhHh7c9hzhqpirCwaN+uBpqRS4wHy5iRWcIBWiUYkMXZvDuu9g3/xT69eb1zfolMPEnlxt8F58exxaB2ibdaDcRmzSgSiE11Hka7rT0Ip5IXrancu0oMDZDq32zh4si+yhrRAQNfZLZI3r8e44QcSbrfBosZTUop46YpGThR4UYC5udvdRj04pn5qRgNewYaDXJzQO9CijeHvYTTE7ZmwmWGGGWaYYYYZZphBEF4+QwgvniH+f0i9fWoWKTBSey8+f2afwn/39n7+Yj+9ffcbSf2z9/7d53fvPv97tPcOKb0/2tv7vPf+PV59/3PqIX4d/Tp68fbtr7dvXxzt/fyJZjj6B+f7lgzyz8uXRzjU0Uv68/k9glr8D7BiqwVJQTUsAAAAAElFTkSuQmCC" alt=""><span> Dammie's
+    kitchen</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Menu</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="./about.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./contact.html">Contact</a>
+        </li>
+       <button class="btn">Order Now!</button>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+    <div>
+        <p>Welcome to</p>
+        <h1>DAMMIE'S KITCHEN</h1>
+        <p>Good Food. Good Mood.</p>
+        <button class="on">Explore our Menu</button>
+    </div>
+    <div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQop24o_aXoiC01u7G0pTK4R99VdLjNgVXxAjS9xBGFQ&s=10" alt="">
+    </div>
+</div>
+     <div class="our">
+         <h4>-Our Menu-</h4>
+     </div>
+<div class="menu">
+   <div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSioSiRCz9zSoWGMgkyA5mck73NIlu98h-hRDCwuoduZA&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-title">Jollof Rice</h5>
+    <p class="card-text">Taste Nigerian party rice.</p>
+    <span class="card-title">#3,500</span>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5YaadT1eAdcJNHbQHPX_auMahYVZJp4zcX4tuvKzPqg&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+      <h5 class="card-title">Fried Rice</h5>
+    <p class="card-text">Rice mixed with fresh vegetables.</p>
+    <span class="card-title">#4,000</span>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1CPLLpFGX2b1ha2C4F6UE5l1AAmthBmDxYRrxZnCY0w&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-title">Native Rice</h5>
+    <p class="card-text">Traditional rice with local spices.</p>
+    <span class="card-title">#4,500</span>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnJ6PVVJQNvPR2iK1-hDdyKBXd89MlyFRW4dIXwo6Q0w&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Pounded Yam</h5>
+    <p class="card-text">Soft and freshly pounded yam.</p>
+    <span class="card-title">#5,000</span>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYP3qwSwObA7YuwGQ9AJCUlBiGM2j0kw_rlX-48VMh1g&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+      <h5 class="card-title">Amala</h5>
+    <p class="card-text">Soft, freshly prepared amala served with delious traditional soup.</p>
+    <span class="card-title">#4,500</span>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrdKAWf78-SXBNXJKDD5yNaB1ejz0KWcUM-0LNQ3nsig&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-title">Yam Porridge</h5>
+    <p class="card-text">Tender yam cooked in a rich and flavourful sauce.</p>
+    <span class="card-title">#3,500</span>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLIWNma0G6WGLRh8DYgAj-KCeQeILdWF3eBeBvmVRVIQ&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-title">Plaintain and Egg</h5>
+    <p class="card-text">Sweet fried plaintain served with freshly prepared egg sauce.</p>
+    <span class="card-title">#2,500</span>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9aHqoC6PFAquE3R7S4evusyjtKIUiRAjjOcN55cVI6g&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-title">Pasta</h5>
+    <p class="card-text">Delious pasta cooked with rich sauce and seasoning.</p>
+    <span class="card-title">#3,000</span>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW4SBl9gaNQXQ2KhVhAalGEE0F7pOR78rBrjzHLHLDhA&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+     <h5 class="card-title">Noodles</h5>
+    <p class="card-text">Tasty noodles with vegetables.</p>
+    <span class="card-title">#2,500</span>
+  </div>
+</div>
+</div>
+</body>
+</html>
